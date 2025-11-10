@@ -1,0 +1,130 @@
+startDelaySeconds: 0
+ssl: false
+lowercaseOutputName: false
+lowercaseOutputLabelNames: false
+
+rules:
+  - pattern: 'java.lang<type=Memory><HeapMemoryUsage>(\w+)'
+    name: jvm_memory_heap_$1
+    type: GAUGE
+
+  - pattern: 'java.lang<type=Memory><NonHeapMemoryUsage>(\w+)'
+    name: jvm_memory_nonheap_$1
+    type: GAUGE
+
+  - pattern: 'java.lang<type=Memory><ObjectPendingFinalizationCount>(\w+)'
+    name: jvm_memory_objects_pending_finalization
+    type: GAUGE
+
+  - pattern: 'java.lang<type=MemoryPool, name=(.*)><Usage>(\w+)'
+    name: jvm_memory_pool_bytes_$2
+    labels:
+      pool: "$1"
+    type: GAUGE
+
+  - pattern: 'java.lang<type=MemoryPool, name=(.*)><PeakUsage>(\w+)'
+    name: jvm_memory_pool_peak_bytes_$2
+    labels:
+      pool: "$1"
+    type: GAUGE
+
+  - pattern: 'java.lang<type=MemoryPool, name=(.*)><CollectionUsage>(\w+)'
+    name: jvm_memory_pool_collection_bytes_$2
+    labels:
+      pool: "$1"
+    type: GAUGE
+
+  - pattern: 'java.lang<type=GarbageCollector, name=(.*)><CollectionCount>'
+    name: jvm_gc_collection_count
+    labels:
+      gc: "$1"
+    type: COUNTER
+
+  - pattern: 'java.lang<type=GarbageCollector, name=(.*)><CollectionTime>'
+    name: jvm_gc_collection_time_ms
+    labels:
+      gc: "$1"
+    type: COUNTER
+
+  - pattern: 'java.lang<type=GarbageCollector, name=(.*)><LastGcInfo><duration>'
+    name: jvm_gc_last_duration_ms
+    labels:
+      gc: "$1"
+    type: GAUGE
+
+  - pattern: 'java.lang<type=Threading><(\w+)ThreadCount>'
+    name: jvm_threads_$1
+    type: GAUGE
+
+  - pattern: 'java.lang<type=Threading><PeakThreadCount>'
+    name: jvm_threads_peak
+    type: GAUGE
+
+  - pattern: 'java.lang<type=Threading><TotalStartedThreadCount>'
+    name: jvm_threads_started_total
+    type: COUNTER
+
+  - pattern: 'java.lang<type=ClassLoading><LoadedClassCount>'
+    name: jvm_classes_loaded
+    type: GAUGE
+
+  - pattern: 'java.lang<type=ClassLoading><UnloadedClassCount>'
+    name: jvm_classes_unloaded_total
+    type: COUNTER
+
+  - pattern: 'java.lang<type=ClassLoading><TotalLoadedClassCount>'
+    name: jvm_classes_loaded_total
+    type: COUNTER
+
+  - pattern: 'java.lang<type=Runtime><Uptime>'
+    name: jvm_runtime_uptime_ms
+    type: GAUGE
+
+  - pattern: 'java.lang<type=Runtime><StartTime>'
+    name: jvm_runtime_start_time_ms
+    type: GAUGE
+
+  - pattern: 'java.lang<type=OperatingSystem><ProcessCpuLoad>'
+    name: process_cpu_usage
+    type: GAUGE
+
+  - pattern: 'java.lang<type=OperatingSystem><SystemCpuLoad>'
+    name: system_cpu_usage
+    type: GAUGE
+
+  - pattern: 'java.lang<type=OperatingSystem><ProcessCpuTime>'
+    name: process_cpu_time_ns
+    type: COUNTER
+
+  - pattern: 'java.lang<type=OperatingSystem><FreePhysicalMemorySize>'
+    name: system_memory_free_bytes
+    type: GAUGE
+
+  - pattern: 'java.lang<type=OperatingSystem><TotalPhysicalMemorySize>'
+    name: system_memory_total_bytes
+    type: GAUGE
+
+  - pattern: 'java.lang<type=OperatingSystem><OpenFileDescriptorCount>'
+    name: process_open_fds
+    type: GAUGE
+
+  - pattern: 'java.lang<type=OperatingSystem><MaxFileDescriptorCount>'
+    name: process_max_fds
+    type: GAUGE
+
+  - pattern: 'com.zaxxer.hikari<type=Pool, name=(.*)><(\w+)>'
+    name: hikaricp_$2
+    labels:
+      pool: "$1"
+    type: GAUGE
+
+  - pattern: 'org.hibernate.core<type=Statistics><(\w+)'
+    name: hibernate_$1
+    type: GAUGE
+
+  - pattern: 'org.hibernate.core<type=Statistics, name=(.*)><(\w+)>'
+    name: hibernate_$2
+    labels:
+      entity: "$1"
+    type: GAUGE
+

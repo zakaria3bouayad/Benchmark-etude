@@ -1,0 +1,6 @@
+{
+  "code": "${categoryCode}",
+  "name": "${categoryName}",
+  "description": "${categoryDescription}"
+}
+

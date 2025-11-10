@@ -1,0 +1,7 @@
+/Users/zineb/Desktop/rest-benchmark/variant-a-jersey/src/main/java/ma/benchmark/jersey/JerseyApplication.java
+/Users/zineb/Desktop/rest-benchmark/variant-a-jersey/src/main/java/ma/benchmark/jersey/config/PersistenceConfig.java
+/Users/zineb/Desktop/rest-benchmark/variant-a-jersey/src/main/java/ma/benchmark/jersey/exception/RestExceptionMapper.java
+/Users/zineb/Desktop/rest-benchmark/variant-a-jersey/src/main/java/ma/benchmark/jersey/resource/CategoryResource.java
+/Users/zineb/Desktop/rest-benchmark/variant-a-jersey/src/main/java/ma/benchmark/jersey/resource/ItemResource.java
+/Users/zineb/Desktop/rest-benchmark/variant-a-jersey/src/main/java/ma/benchmark/jersey/service/CategoryService.java
+/Users/zineb/Desktop/rest-benchmark/variant-a-jersey/src/main/java/ma/benchmark/jersey/service/ItemService.java

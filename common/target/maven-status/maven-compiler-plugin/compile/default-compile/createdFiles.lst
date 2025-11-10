@@ -1,0 +1,7 @@
+com/example/common/dto/CategoryDto$CategoryDtoBuilder.class
+com/example/common/entity/Category.class
+com/example/common/entity/Item.class
+com/example/common/dto/ItemDto$ItemDtoBuilder.class
+com/example/Main.class
+com/example/common/dto/ItemDto.class
+com/example/common/dto/CategoryDto.class

@@ -1,0 +1,6 @@
+ma/benchmark/datarest/repository/CategoryRepository.class
+ma/benchmark/datarest/repository/ItemRepository.class
+ma/benchmark/datarest/projection/CategoryProjection.class
+ma/benchmark/datarest/DataRestApplication.class
+ma/benchmark/Main.class
+ma/benchmark/datarest/projection/ItemProjection.class

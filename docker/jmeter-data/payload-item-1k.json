@@ -1,0 +1,9 @@
+{
+  "sku": "SKU-NEW-1K-${__UUID()}",
+  "name": "New Item 1K - ${__time(yyyyMMddHHmmssSSS)}",
+  "price": 145.50,
+  "stock": 750,
+  "categoryId": 2002,
+  "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam consequat lorem at sagittis elementum. Vestibulum auctor orci sed rhoncus aliquam. Donec commodo volutpat massa, eu dictum nisl posuere id. Nam mattis suscipit risus quis vulputate. Donec at lorem sit amet metus porttitor ultricies id eu felis. Integer sed fermentum sem. Nullam dui enim, venenatis vitae sollicitudin sit amet, accumsan vitae nisi. Pellentesque consequat, libero sed condimentum iaculis, nisi neque gravida augue, a varius justo justo sed ligula. Vivamus fringilla, sem nec turpis. "
+}
+

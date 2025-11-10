@@ -1,0 +1,8 @@
+ma/benchmark/jersey/resource/ItemResource.class
+ma/benchmark/jersey/exception/RestExceptionMapper.class
+ma/benchmark/jersey/config/PersistenceConfig.class
+ma/benchmark/jersey/service/ItemService.class
+ma/benchmark/jersey/JerseyApplication.class
+ma/benchmark/jersey/resource/CategoryResource.class
+ma/benchmark/jersey/config/PersistenceConfig$Holder.class
+ma/benchmark/jersey/service/CategoryService.class

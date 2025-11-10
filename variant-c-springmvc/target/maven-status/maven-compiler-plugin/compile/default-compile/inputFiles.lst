@@ -1,0 +1,8 @@
+/Users/zineb/Desktop/rest-benchmark/variant-c-springmvc/src/main/java/ma/benchmark/springmvc/SpringMvcApplication.java
+/Users/zineb/Desktop/rest-benchmark/variant-c-springmvc/src/main/java/ma/benchmark/springmvc/config/AppConfig.java
+/Users/zineb/Desktop/rest-benchmark/variant-c-springmvc/src/main/java/ma/benchmark/springmvc/controller/CategoryController.java
+/Users/zineb/Desktop/rest-benchmark/variant-c-springmvc/src/main/java/ma/benchmark/springmvc/controller/ItemController.java
+/Users/zineb/Desktop/rest-benchmark/variant-c-springmvc/src/main/java/ma/benchmark/springmvc/repository/CategoryRepository.java
+/Users/zineb/Desktop/rest-benchmark/variant-c-springmvc/src/main/java/ma/benchmark/springmvc/repository/ItemRepository.java
+/Users/zineb/Desktop/rest-benchmark/variant-c-springmvc/src/main/java/ma/benchmark/springmvc/service/CategoryService.java
+/Users/zineb/Desktop/rest-benchmark/variant-c-springmvc/src/main/java/ma/benchmark/springmvc/service/ItemService.java

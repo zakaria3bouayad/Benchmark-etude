@@ -1,0 +1,486 @@
+2025-11-10 22:16:56,387 INFO o.a.j.u.JMeterUtils: Setting Locale to en_EN
+2025-11-10 22:16:56,400 INFO o.a.j.JMeter: Loading user properties from: /opt/homebrew/Cellar/jmeter/5.6.3/libexec/bin/user.properties
+2025-11-10 22:16:56,401 INFO o.a.j.JMeter: Loading system properties from: /opt/homebrew/Cellar/jmeter/5.6.3/libexec/bin/system.properties
+2025-11-10 22:16:56,404 INFO o.a.j.JMeter: Copyright (c) 1998-2024 The Apache Software Foundation
+2025-11-10 22:16:56,404 INFO o.a.j.JMeter: Version 5.6.3
+2025-11-10 22:16:56,404 INFO o.a.j.JMeter: java.version=21.0.8
+2025-11-10 22:16:56,404 INFO o.a.j.JMeter: java.vm.name=OpenJDK 64-Bit Server VM
+2025-11-10 22:16:56,404 INFO o.a.j.JMeter: os.name=Mac OS X
+2025-11-10 22:16:56,404 INFO o.a.j.JMeter: os.arch=aarch64
+2025-11-10 22:16:56,404 INFO o.a.j.JMeter: os.version=15.6.1
+2025-11-10 22:16:56,404 INFO o.a.j.JMeter: file.encoding=UTF-8
+2025-11-10 22:16:56,404 INFO o.a.j.JMeter: java.awt.headless=null
+2025-11-10 22:16:56,404 INFO o.a.j.JMeter: Max memory     =1073741824
+2025-11-10 22:16:56,404 INFO o.a.j.JMeter: Available Processors =8
+2025-11-10 22:16:56,410 INFO o.a.j.JMeter: Default Locale=English (EN)
+2025-11-10 22:16:56,410 INFO o.a.j.JMeter: JMeter  Locale=English (EN)
+2025-11-10 22:16:56,411 INFO o.a.j.JMeter: JMeterHome=/opt/homebrew/Cellar/jmeter/5.6.3/libexec
+2025-11-10 22:16:56,411 INFO o.a.j.JMeter: user.dir  =/Users/zineb/Desktop/rest-benchmark
+2025-11-10 22:16:56,411 INFO o.a.j.JMeter: PWD       =/Users/zineb/Desktop/rest-benchmark
+2025-11-10 22:16:56,412 INFO o.a.j.JMeter: IP: 127.0.0.1 Name: Zinebs-MacBook-Pro.local FullName: localhost
+2025-11-10 22:16:56,420 INFO o.a.j.JMeter: Loaded icon properties from org/apache/jmeter/images/icon.properties
+2025-11-10 22:16:56,755 INFO o.a.j.JMeterGuiLauncher: Setting LAF to: com.github.weisj.darklaf.DarkLaf:com.github.weisj.darklaf.theme.DarculaTheme
+2025-11-10 22:16:57,618 INFO o.a.j.r.ClassFinder: Will scan jar /opt/homebrew/Cellar/jmeter/5.6.3/libexec/lib/ext/jmeter-plugins-manager-1.9.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.gui.action.Command], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2025-11-10 22:16:57,677 INFO o.a.j.r.ClassFinder: Will scan jar /opt/homebrew/Cellar/jmeter/5.6.3/libexec/lib/ext/jmeter-plugins-manager-1.9.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.gui.plugin.MenuCreator], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2025-11-10 22:16:57,746 INFO o.j.r.JARSourceHTTP: Requesting https://jmeter-plugins.org/repo/?installID=mac_os_x-202770241bb0b45ee87ea8a8e167c8af-gui
+2025-11-10 22:16:59,416 INFO o.j.r.PluginManager: Plugins Status: [jpgc-plugins-manager=1.9, jmeter-core=5.6.3, jmeter-ftp=5.6.3, jmeter-http=5.6.3, jmeter-jdbc=5.6.3, jmeter-jms=5.6.3, jmeter-junit=5.6.3, jmeter-java=5.6.3, jmeter-ldap=5.6.3, jmeter-mail=5.6.3, jmeter-mongodb=5.6.3, jmeter-native=5.6.3, jmeter-tcp=5.6.3, jmeter-components=5.6.3]
+2025-11-10 22:16:59,417 INFO o.j.r.PluginManagerMenuItem: Plugins Manager has upgrades: [jpgc-plugins-manager]
+2025-11-10 22:17:14,333 INFO o.a.j.s.FileServer: Default base='/Users/zineb/Desktop/rest-benchmark'
+2025-11-10 22:17:14,334 INFO o.a.j.g.a.Load: Loading file: /Users/zineb/Desktop/rest-benchmark/docker/jmeter-plan/read-heavy.jmx
+2025-11-10 22:17:14,334 INFO o.a.j.s.FileServer: Set new base='/Users/zineb/Desktop/rest-benchmark/docker/jmeter-plan'
+2025-11-10 22:17:14,415 INFO o.a.j.s.SaveService: Testplan (JMX) version: 2.2. Testlog (JTL) version: 2.2
+2025-11-10 22:17:14,418 INFO o.a.j.s.SaveService: Using SaveService properties version 5.0
+2025-11-10 22:17:14,419 INFO o.a.j.s.SaveService: Using SaveService properties file encoding UTF-8
+2025-11-10 22:17:14,419 INFO o.a.j.s.SaveService: Loading file: /Users/zineb/Desktop/rest-benchmark/docker/jmeter-plan/read-heavy.jmx
+2025-11-10 22:17:14,469 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/html is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2025-11-10 22:17:14,469 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xhtml+xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2025-11-10 22:17:14,469 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2025-11-10 22:17:14,469 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2025-11-10 22:17:14,469 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/vnd.wap.wml is org.apache.jmeter.protocol.http.parser.RegexpHTMLParser
+2025-11-10 22:17:14,469 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/css is org.apache.jmeter.protocol.http.parser.CssParser
+2025-11-10 22:17:14,470 INFO o.a.j.s.SampleResult: Note: Sample TimeStamps are START times
+2025-11-10 22:17:14,470 INFO o.a.j.s.SampleResult: sampleresult.default.encoding is set to UTF-8
+2025-11-10 22:17:14,470 INFO o.a.j.s.SampleResult: sampleresult.useNanoTime=true
+2025-11-10 22:17:14,470 INFO o.a.j.s.SampleResult: sampleresult.nanoThreadSleep=5000
+2025-11-10 22:17:14,629 INFO o.a.j.r.ClassFinder: Will scan jar /opt/homebrew/Cellar/jmeter/5.6.3/libexec/lib/ext/jmeter-plugins-manager-1.9.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.visualizers.backend.BackendListenerClient], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2025-11-10 22:17:14,689 INFO o.a.j.r.ClassFinder: Will scan jar /opt/homebrew/Cellar/jmeter/5.6.3/libexec/lib/ext/jmeter-plugins-manager-1.9.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.visualizers.ResultRenderer], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2025-11-10 22:17:14,697 INFO o.a.j.r.ClassFinder: Will scan jar /opt/homebrew/Cellar/jmeter/5.6.3/libexec/lib/ext/jmeter-plugins-manager-1.9.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.visualizers.RequestView], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2025-11-10 22:17:14,717 INFO o.a.j.s.FileServer: Set new base='/Users/zineb/Desktop/rest-benchmark/docker/jmeter-plan'
+2025-11-10 22:25:37,170 INFO o.a.j.e.StandardJMeterEngine: Running the test!
+2025-11-10 22:25:37,170 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2025-11-10 22:25:37,170 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2025-11-10 22:25:37,170 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must contain the string: '.functions.'
+2025-11-10 22:25:37,170 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must not contain the string: '.gui.'
+2025-11-10 22:25:37,188 INFO o.a.j.r.ClassFinder: Will scan jar /opt/homebrew/Cellar/jmeter/5.6.3/libexec/lib/ext/jmeter-plugins-manager-1.9.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.functions.Function], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2025-11-10 22:25:37,194 INFO o.a.j.v.b.BackendListener: Backend Listener: Starting worker with class: class org.apache.jmeter.visualizers.backend.influxdb.InfluxdbBackendListenerClient and queue capacity: 5000
+2025-11-10 22:25:37,194 INFO o.a.j.v.b.BackendListener: Backend Listener: Started  worker with class: class org.apache.jmeter.visualizers.backend.influxdb.InfluxdbBackendListenerClient
+2025-11-10 22:25:37,224 INFO o.a.j.g.u.JMeterMenuBar: setRunning(true, *local*)
+2025-11-10 22:25:37,246 INFO o.a.j.e.StandardJMeterEngine: Starting ThreadGroup: 1 : READ Heavy – 50 Threads
+2025-11-10 22:25:37,246 INFO o.a.j.e.StandardJMeterEngine: Starting 50 threads for group READ Heavy – 50 Threads.
+2025-11-10 22:25:37,246 INFO o.a.j.e.StandardJMeterEngine: Thread will continue on error
+2025-11-10 22:25:37,246 INFO o.a.j.t.ThreadGroup: Starting thread group... number=1 threads=50 ramp-up=60 delayedStart=false
+2025-11-10 22:25:37,249 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 50 Threads 1-1
+2025-11-10 22:25:37,250 INFO o.a.j.s.FileServer: Stored: /Users/zineb/Desktop/rest-benchmark/docker/jmeter-data/categories.csv
+2025-11-10 22:25:37,255 INFO o.a.j.s.FileServer: Stored: /Users/zineb/Desktop/rest-benchmark/docker/jmeter-data/items.csv
+2025-11-10 22:25:37,269 INFO o.a.j.t.ThreadGroup: Started thread group number 1
+2025-11-10 22:25:37,269 INFO o.a.j.e.StandardJMeterEngine: Starting ThreadGroup: 2 : READ Heavy – 100 Threads
+2025-11-10 22:25:37,269 INFO o.a.j.e.StandardJMeterEngine: Starting 50 threads for group READ Heavy – 100 Threads.
+2025-11-10 22:25:37,269 INFO o.a.j.e.StandardJMeterEngine: Thread will continue on error
+2025-11-10 22:25:37,269 INFO o.a.j.t.ThreadGroup: Starting thread group... number=2 threads=50 ramp-up=60 delayedStart=false
+2025-11-10 22:25:37,270 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 100 Threads 2-1
+2025-11-10 22:25:37,271 INFO o.a.j.t.JMeterThread: Thread is done: READ Heavy – 100 Threads 2-1
+2025-11-10 22:25:37,271 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 100 Threads 2-1
+2025-11-10 22:25:37,284 INFO o.a.j.t.ThreadGroup: Started thread group number 2
+2025-11-10 22:25:37,284 INFO o.a.j.e.StandardJMeterEngine: Starting ThreadGroup: 3 : READ Heavy – 200 Threads
+2025-11-10 22:25:37,284 INFO o.a.j.e.StandardJMeterEngine: Starting 50 threads for group READ Heavy – 200 Threads.
+2025-11-10 22:25:37,284 INFO o.a.j.e.StandardJMeterEngine: Thread will continue on error
+2025-11-10 22:25:37,284 INFO o.a.j.t.ThreadGroup: Starting thread group... number=3 threads=50 ramp-up=60 delayedStart=false
+2025-11-10 22:25:37,284 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 200 Threads 3-1
+2025-11-10 22:25:37,285 INFO o.a.j.t.JMeterThread: Thread is done: READ Heavy – 200 Threads 3-1
+2025-11-10 22:25:37,285 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 200 Threads 3-1
+2025-11-10 22:25:37,294 INFO o.a.j.t.ThreadGroup: Started thread group number 3
+2025-11-10 22:25:37,294 INFO o.a.j.e.StandardJMeterEngine: All thread groups have been started
+2025-11-10 22:25:37,593 INFO o.a.j.p.h.s.HTTPHCAbstractImpl: Local host = Zinebs-MacBook-Pro.local
+2025-11-10 22:25:37,596 INFO o.a.j.p.h.s.HTTPHC4Impl: HTTP request retry count = 0
+2025-11-10 22:25:38,253 INFO o.a.j.u.JsseSSLManager: Using default SSL protocol: TLS
+2025-11-10 22:25:38,253 INFO o.a.j.u.JsseSSLManager: SSL session context: per-thread
+2025-11-10 22:25:38,449 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 50 Threads 1-2
+2025-11-10 22:25:38,472 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 100 Threads 2-2
+2025-11-10 22:25:38,490 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 200 Threads 3-2
+2025-11-10 22:25:38,874 INFO o.a.j.t.JMeterThread: Thread is done: READ Heavy – 100 Threads 2-2
+2025-11-10 22:25:38,874 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 100 Threads 2-2
+2025-11-10 22:25:39,156 INFO o.a.j.t.JMeterThread: Thread is done: READ Heavy – 200 Threads 3-2
+2025-11-10 22:25:39,156 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 200 Threads 3-2
+2025-11-10 22:25:39,652 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 50 Threads 1-3
+2025-11-10 22:25:39,675 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 100 Threads 2-3
+2025-11-10 22:25:39,688 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 200 Threads 3-3
+2025-11-10 22:25:40,078 INFO o.a.j.t.JMeterThread: Thread is done: READ Heavy – 100 Threads 2-3
+2025-11-10 22:25:40,078 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 100 Threads 2-3
+2025-11-10 22:25:40,308 INFO o.a.j.t.JMeterThread: Thread is done: READ Heavy – 200 Threads 3-3
+2025-11-10 22:25:40,308 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 200 Threads 3-3
+2025-11-10 22:25:40,851 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 50 Threads 1-4
+2025-11-10 22:25:40,875 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 100 Threads 2-4
+2025-11-10 22:25:40,889 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 200 Threads 3-4
+2025-11-10 22:25:41,226 INFO o.a.j.t.JMeterThread: Thread is done: READ Heavy – 100 Threads 2-4
+2025-11-10 22:25:41,227 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 100 Threads 2-4
+2025-11-10 22:25:41,403 INFO o.a.j.t.JMeterThread: Thread is done: READ Heavy – 200 Threads 3-4
+2025-11-10 22:25:41,403 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 200 Threads 3-4
+2025-11-10 22:25:42,052 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 50 Threads 1-5
+2025-11-10 22:25:42,075 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 100 Threads 2-5
+2025-11-10 22:25:42,076 INFO o.a.j.t.JMeterThread: Thread is done: READ Heavy – 100 Threads 2-5
+2025-11-10 22:25:42,076 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 100 Threads 2-5
+2025-11-10 22:25:42,090 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 200 Threads 3-5
+2025-11-10 22:25:42,092 INFO o.a.j.t.JMeterThread: Thread is done: READ Heavy – 200 Threads 3-5
+2025-11-10 22:25:42,092 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 200 Threads 3-5
+2025-11-10 22:25:43,252 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 50 Threads 1-6
+2025-11-10 22:25:43,276 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 100 Threads 2-6
+2025-11-10 22:25:43,290 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 200 Threads 3-6
+2025-11-10 22:25:43,922 INFO o.a.j.t.JMeterThread: Thread is done: READ Heavy – 100 Threads 2-6
+2025-11-10 22:25:43,923 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 100 Threads 2-6
+2025-11-10 22:25:44,174 INFO o.a.j.t.JMeterThread: Thread is done: READ Heavy – 200 Threads 3-6
+2025-11-10 22:25:44,174 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 200 Threads 3-6
+2025-11-10 22:25:44,452 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 50 Threads 1-7
+2025-11-10 22:25:44,476 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 100 Threads 2-7
+2025-11-10 22:25:44,477 INFO o.a.j.t.JMeterThread: Thread is done: READ Heavy – 100 Threads 2-7
+2025-11-10 22:25:44,478 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 100 Threads 2-7
+2025-11-10 22:25:44,491 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 200 Threads 3-7
+2025-11-10 22:25:44,491 INFO o.a.j.t.JMeterThread: Thread is done: READ Heavy – 200 Threads 3-7
+2025-11-10 22:25:44,492 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 200 Threads 3-7
+2025-11-10 22:25:45,653 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 50 Threads 1-8
+2025-11-10 22:25:45,675 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 100 Threads 2-8
+2025-11-10 22:25:45,689 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 200 Threads 3-8
+2025-11-10 22:25:46,609 INFO o.a.j.t.JMeterThread: Thread is done: READ Heavy – 100 Threads 2-8
+2025-11-10 22:25:46,609 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 100 Threads 2-8
+2025-11-10 22:25:46,619 INFO o.a.j.t.JMeterThread: Thread is done: READ Heavy – 200 Threads 3-8
+2025-11-10 22:25:46,619 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 200 Threads 3-8
+2025-11-10 22:25:46,848 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 50 Threads 1-9
+2025-11-10 22:25:46,875 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 100 Threads 2-9
+2025-11-10 22:25:46,876 INFO o.a.j.t.JMeterThread: Thread is done: READ Heavy – 100 Threads 2-9
+2025-11-10 22:25:46,876 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 100 Threads 2-9
+2025-11-10 22:25:46,889 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 200 Threads 3-9
+2025-11-10 22:25:46,889 INFO o.a.j.t.JMeterThread: Thread is done: READ Heavy – 200 Threads 3-9
+2025-11-10 22:25:46,890 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 200 Threads 3-9
+2025-11-10 22:25:48,047 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 50 Threads 1-10
+2025-11-10 22:25:48,071 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 100 Threads 2-10
+2025-11-10 22:25:48,085 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 200 Threads 3-10
+2025-11-10 22:25:48,391 INFO o.a.j.t.JMeterThread: Thread is done: READ Heavy – 100 Threads 2-10
+2025-11-10 22:25:48,392 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 100 Threads 2-10
+2025-11-10 22:25:48,610 INFO o.a.j.t.JMeterThread: Thread is done: READ Heavy – 200 Threads 3-10
+2025-11-10 22:25:48,610 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 200 Threads 3-10
+2025-11-10 22:25:49,247 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 50 Threads 1-11
+2025-11-10 22:25:49,272 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 100 Threads 2-11
+2025-11-10 22:25:49,273 INFO o.a.j.t.JMeterThread: Thread is done: READ Heavy – 100 Threads 2-11
+2025-11-10 22:25:49,274 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 100 Threads 2-11
+2025-11-10 22:25:49,286 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 200 Threads 3-11
+2025-11-10 22:25:49,286 INFO o.a.j.t.JMeterThread: Thread is done: READ Heavy – 200 Threads 3-11
+2025-11-10 22:25:49,286 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 200 Threads 3-11
+2025-11-10 22:25:50,452 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 50 Threads 1-12
+2025-11-10 22:25:50,474 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 100 Threads 2-12
+2025-11-10 22:25:50,490 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 200 Threads 3-12
+2025-11-10 22:25:50,949 INFO o.a.j.t.JMeterThread: Thread is done: READ Heavy – 100 Threads 2-12
+2025-11-10 22:25:50,949 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 100 Threads 2-12
+2025-11-10 22:25:51,081 INFO o.a.j.t.JMeterThread: Thread is done: READ Heavy – 200 Threads 3-12
+2025-11-10 22:25:51,081 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 200 Threads 3-12
+2025-11-10 22:25:51,652 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 50 Threads 1-13
+2025-11-10 22:25:51,673 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 100 Threads 2-13
+2025-11-10 22:25:51,690 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 200 Threads 3-13
+2025-11-10 22:25:52,110 INFO o.a.j.t.JMeterThread: Thread is done: READ Heavy – 100 Threads 2-13
+2025-11-10 22:25:52,110 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 100 Threads 2-13
+2025-11-10 22:25:52,197 INFO o.a.j.t.JMeterThread: Thread is done: READ Heavy – 200 Threads 3-13
+2025-11-10 22:25:52,197 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 200 Threads 3-13
+2025-11-10 22:25:52,849 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 50 Threads 1-14
+2025-11-10 22:25:52,876 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 100 Threads 2-14
+2025-11-10 22:25:52,889 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 200 Threads 3-14
+2025-11-10 22:25:53,350 INFO o.a.j.t.JMeterThread: Thread is done: READ Heavy – 100 Threads 2-14
+2025-11-10 22:25:53,350 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 100 Threads 2-14
+2025-11-10 22:25:53,371 INFO o.a.j.t.JMeterThread: Thread is done: READ Heavy – 200 Threads 3-14
+2025-11-10 22:25:53,371 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 200 Threads 3-14
+2025-11-10 22:25:54,047 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 50 Threads 1-15
+2025-11-10 22:25:54,075 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 100 Threads 2-15
+2025-11-10 22:25:54,076 INFO o.a.j.t.JMeterThread: Thread is done: READ Heavy – 100 Threads 2-15
+2025-11-10 22:25:54,076 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 100 Threads 2-15
+2025-11-10 22:25:54,089 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 200 Threads 3-15
+2025-11-10 22:25:54,089 INFO o.a.j.t.JMeterThread: Thread is done: READ Heavy – 200 Threads 3-15
+2025-11-10 22:25:54,089 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 200 Threads 3-15
+2025-11-10 22:25:55,249 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 50 Threads 1-16
+2025-11-10 22:25:55,274 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 100 Threads 2-16
+2025-11-10 22:25:55,289 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 200 Threads 3-16
+2025-11-10 22:25:56,420 INFO o.a.j.t.JMeterThread: Thread is done: READ Heavy – 100 Threads 2-16
+2025-11-10 22:25:56,421 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 100 Threads 2-16
+2025-11-10 22:25:56,429 INFO o.a.j.t.JMeterThread: Thread is done: READ Heavy – 200 Threads 3-16
+2025-11-10 22:25:56,429 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 200 Threads 3-16
+2025-11-10 22:25:56,447 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 50 Threads 1-17
+2025-11-10 22:25:56,474 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 100 Threads 2-17
+2025-11-10 22:25:56,475 INFO o.a.j.t.JMeterThread: Thread is done: READ Heavy – 100 Threads 2-17
+2025-11-10 22:25:56,475 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 100 Threads 2-17
+2025-11-10 22:25:56,484 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 200 Threads 3-17
+2025-11-10 22:25:56,484 INFO o.a.j.t.JMeterThread: Thread is done: READ Heavy – 200 Threads 3-17
+2025-11-10 22:25:56,484 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 200 Threads 3-17
+2025-11-10 22:25:57,651 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 50 Threads 1-18
+2025-11-10 22:25:57,675 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 100 Threads 2-18
+2025-11-10 22:25:57,685 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 200 Threads 3-18
+2025-11-10 22:25:58,556 INFO o.a.j.t.JMeterThread: Thread is done: READ Heavy – 100 Threads 2-18
+2025-11-10 22:25:58,557 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 100 Threads 2-18
+2025-11-10 22:25:58,582 INFO o.a.j.t.JMeterThread: Thread is done: READ Heavy – 200 Threads 3-18
+2025-11-10 22:25:58,583 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 200 Threads 3-18
+2025-11-10 22:25:58,853 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 50 Threads 1-19
+2025-11-10 22:25:58,872 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 100 Threads 2-19
+2025-11-10 22:25:58,873 INFO o.a.j.t.JMeterThread: Thread is done: READ Heavy – 100 Threads 2-19
+2025-11-10 22:25:58,874 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 100 Threads 2-19
+2025-11-10 22:25:58,891 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 200 Threads 3-19
+2025-11-10 22:25:58,891 INFO o.a.j.t.JMeterThread: Thread is done: READ Heavy – 200 Threads 3-19
+2025-11-10 22:25:58,891 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 200 Threads 3-19
+2025-11-10 22:26:00,052 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 50 Threads 1-20
+2025-11-10 22:26:00,074 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 100 Threads 2-20
+2025-11-10 22:26:00,090 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 200 Threads 3-20
+2025-11-10 22:26:00,380 INFO o.a.j.t.JMeterThread: Thread is done: READ Heavy – 100 Threads 2-20
+2025-11-10 22:26:00,380 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 100 Threads 2-20
+2025-11-10 22:26:00,799 INFO o.a.j.t.JMeterThread: Thread is done: READ Heavy – 200 Threads 3-20
+2025-11-10 22:26:00,799 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 200 Threads 3-20
+2025-11-10 22:26:01,246 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 50 Threads 1-21
+2025-11-10 22:26:01,272 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 100 Threads 2-21
+2025-11-10 22:26:01,272 INFO o.a.j.t.JMeterThread: Thread is done: READ Heavy – 100 Threads 2-21
+2025-11-10 22:26:01,272 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 100 Threads 2-21
+2025-11-10 22:26:01,286 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 200 Threads 3-21
+2025-11-10 22:26:01,286 INFO o.a.j.t.JMeterThread: Thread is done: READ Heavy – 200 Threads 3-21
+2025-11-10 22:26:01,286 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 200 Threads 3-21
+2025-11-10 22:26:02,452 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 50 Threads 1-22
+2025-11-10 22:26:02,473 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 100 Threads 2-22
+2025-11-10 22:26:02,488 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 200 Threads 3-22
+2025-11-10 22:26:02,749 INFO o.a.j.t.JMeterThread: Thread is done: READ Heavy – 100 Threads 2-22
+2025-11-10 22:26:02,749 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 100 Threads 2-22
+2025-11-10 22:26:03,098 INFO o.a.j.t.JMeterThread: Thread is done: READ Heavy – 200 Threads 3-22
+2025-11-10 22:26:03,099 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 200 Threads 3-22
+2025-11-10 22:26:03,648 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 50 Threads 1-23
+2025-11-10 22:26:03,672 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 100 Threads 2-23
+2025-11-10 22:26:03,689 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 200 Threads 3-23
+2025-11-10 22:26:04,272 INFO o.a.j.t.JMeterThread: Thread is done: READ Heavy – 100 Threads 2-23
+2025-11-10 22:26:04,272 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 100 Threads 2-23
+2025-11-10 22:26:04,344 INFO o.a.j.t.JMeterThread: Thread is done: READ Heavy – 200 Threads 3-23
+2025-11-10 22:26:04,345 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 200 Threads 3-23
+2025-11-10 22:26:04,852 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 50 Threads 1-24
+2025-11-10 22:26:04,872 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 100 Threads 2-24
+2025-11-10 22:26:04,888 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 200 Threads 3-24
+2025-11-10 22:26:05,373 INFO o.a.j.t.JMeterThread: Thread is done: READ Heavy – 100 Threads 2-24
+2025-11-10 22:26:05,373 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 100 Threads 2-24
+2025-11-10 22:26:05,592 INFO o.a.j.t.JMeterThread: Thread is done: READ Heavy – 200 Threads 3-24
+2025-11-10 22:26:05,592 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 200 Threads 3-24
+2025-11-10 22:26:06,056 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 50 Threads 1-25
+2025-11-10 22:26:06,072 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 100 Threads 2-25
+2025-11-10 22:26:06,072 INFO o.a.j.t.JMeterThread: Thread is done: READ Heavy – 100 Threads 2-25
+2025-11-10 22:26:06,072 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 100 Threads 2-25
+2025-11-10 22:26:06,091 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 200 Threads 3-25
+2025-11-10 22:26:06,094 INFO o.a.j.t.JMeterThread: Thread is done: READ Heavy – 200 Threads 3-25
+2025-11-10 22:26:06,097 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 200 Threads 3-25
+2025-11-10 22:26:07,252 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 50 Threads 1-26
+2025-11-10 22:26:07,273 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 100 Threads 2-26
+2025-11-10 22:26:07,284 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 200 Threads 3-26
+2025-11-10 22:26:07,940 INFO o.a.j.t.JMeterThread: Thread is done: READ Heavy – 100 Threads 2-26
+2025-11-10 22:26:07,941 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 100 Threads 2-26
+2025-11-10 22:26:08,087 INFO o.a.j.t.JMeterThread: Thread is done: READ Heavy – 200 Threads 3-26
+2025-11-10 22:26:08,087 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 200 Threads 3-26
+2025-11-10 22:26:08,452 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 50 Threads 1-27
+2025-11-10 22:26:08,474 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 100 Threads 2-27
+2025-11-10 22:26:08,475 INFO o.a.j.t.JMeterThread: Thread is done: READ Heavy – 100 Threads 2-27
+2025-11-10 22:26:08,475 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 100 Threads 2-27
+2025-11-10 22:26:08,489 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 200 Threads 3-27
+2025-11-10 22:26:08,490 INFO o.a.j.t.JMeterThread: Thread is done: READ Heavy – 200 Threads 3-27
+2025-11-10 22:26:08,490 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 200 Threads 3-27
+2025-11-10 22:26:09,650 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 50 Threads 1-28
+2025-11-10 22:26:09,673 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 100 Threads 2-28
+2025-11-10 22:26:09,689 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 200 Threads 3-28
+2025-11-10 22:26:10,737 INFO o.a.j.t.JMeterThread: Thread is done: READ Heavy – 200 Threads 3-28
+2025-11-10 22:26:10,737 INFO o.a.j.t.JMeterThread: Thread is done: READ Heavy – 100 Threads 2-28
+2025-11-10 22:26:10,737 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 200 Threads 3-28
+2025-11-10 22:26:10,737 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 100 Threads 2-28
+2025-11-10 22:26:10,849 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 50 Threads 1-29
+2025-11-10 22:26:10,875 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 100 Threads 2-29
+2025-11-10 22:26:10,875 INFO o.a.j.t.JMeterThread: Thread is done: READ Heavy – 100 Threads 2-29
+2025-11-10 22:26:10,875 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 100 Threads 2-29
+2025-11-10 22:26:10,888 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 200 Threads 3-29
+2025-11-10 22:26:10,888 INFO o.a.j.t.JMeterThread: Thread is done: READ Heavy – 200 Threads 3-29
+2025-11-10 22:26:10,888 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 200 Threads 3-29
+2025-11-10 22:26:12,052 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 50 Threads 1-30
+2025-11-10 22:26:12,073 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 100 Threads 2-30
+2025-11-10 22:26:12,086 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 200 Threads 3-30
+2025-11-10 22:26:12,593 INFO o.a.j.t.JMeterThread: Thread is done: READ Heavy – 200 Threads 3-30
+2025-11-10 22:26:12,593 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 200 Threads 3-30
+2025-11-10 22:26:12,605 INFO o.a.j.t.JMeterThread: Thread is done: READ Heavy – 100 Threads 2-30
+2025-11-10 22:26:12,605 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 100 Threads 2-30
+2025-11-10 22:26:13,251 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 50 Threads 1-31
+2025-11-10 22:26:13,270 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 100 Threads 2-31
+2025-11-10 22:26:13,271 INFO o.a.j.t.JMeterThread: Thread is done: READ Heavy – 100 Threads 2-31
+2025-11-10 22:26:13,271 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 100 Threads 2-31
+2025-11-10 22:26:13,289 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 200 Threads 3-31
+2025-11-10 22:26:13,289 INFO o.a.j.t.JMeterThread: Thread is done: READ Heavy – 200 Threads 3-31
+2025-11-10 22:26:13,289 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 200 Threads 3-31
+2025-11-10 22:26:14,447 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 50 Threads 1-32
+2025-11-10 22:26:14,474 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 100 Threads 2-32
+2025-11-10 22:26:14,485 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 200 Threads 3-32
+2025-11-10 22:26:14,816 INFO o.a.j.t.JMeterThread: Thread is done: READ Heavy – 200 Threads 3-32
+2025-11-10 22:26:14,816 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 200 Threads 3-32
+2025-11-10 22:26:14,816 INFO o.a.j.t.JMeterThread: Thread is done: READ Heavy – 100 Threads 2-32
+2025-11-10 22:26:14,817 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 100 Threads 2-32
+2025-11-10 22:26:15,653 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 50 Threads 1-33
+2025-11-10 22:26:15,674 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 100 Threads 2-33
+2025-11-10 22:26:15,689 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 200 Threads 3-33
+2025-11-10 22:26:16,260 INFO o.a.j.t.JMeterThread: Thread is done: READ Heavy – 100 Threads 2-33
+2025-11-10 22:26:16,260 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 100 Threads 2-33
+2025-11-10 22:26:16,340 INFO o.a.j.t.JMeterThread: Thread is done: READ Heavy – 200 Threads 3-33
+2025-11-10 22:26:16,340 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 200 Threads 3-33
+2025-11-10 22:26:16,851 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 50 Threads 1-34
+2025-11-10 22:26:16,873 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 100 Threads 2-34
+2025-11-10 22:26:16,889 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 200 Threads 3-34
+2025-11-10 22:26:17,366 INFO o.a.j.t.JMeterThread: Thread is done: READ Heavy – 100 Threads 2-34
+2025-11-10 22:26:17,366 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 100 Threads 2-34
+2025-11-10 22:26:17,512 INFO o.a.j.t.JMeterThread: Thread is done: READ Heavy – 200 Threads 3-34
+2025-11-10 22:26:17,512 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 200 Threads 3-34
+2025-11-10 22:26:18,052 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 50 Threads 1-35
+2025-11-10 22:26:18,074 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 100 Threads 2-35
+2025-11-10 22:26:18,074 INFO o.a.j.t.JMeterThread: Thread is done: READ Heavy – 100 Threads 2-35
+2025-11-10 22:26:18,074 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 100 Threads 2-35
+2025-11-10 22:26:18,088 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 200 Threads 3-35
+2025-11-10 22:26:18,089 INFO o.a.j.t.JMeterThread: Thread is done: READ Heavy – 200 Threads 3-35
+2025-11-10 22:26:18,089 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 200 Threads 3-35
+2025-11-10 22:26:19,248 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 50 Threads 1-36
+2025-11-10 22:26:19,271 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 100 Threads 2-36
+2025-11-10 22:26:19,290 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 200 Threads 3-36
+2025-11-10 22:26:20,113 INFO o.a.j.t.JMeterThread: Thread is done: READ Heavy – 200 Threads 3-36
+2025-11-10 22:26:20,114 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 200 Threads 3-36
+2025-11-10 22:26:20,400 INFO o.a.j.t.JMeterThread: Thread is done: READ Heavy – 100 Threads 2-36
+2025-11-10 22:26:20,400 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 100 Threads 2-36
+2025-11-10 22:26:20,447 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 50 Threads 1-37
+2025-11-10 22:26:20,472 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 100 Threads 2-37
+2025-11-10 22:26:20,472 INFO o.a.j.t.JMeterThread: Thread is done: READ Heavy – 100 Threads 2-37
+2025-11-10 22:26:20,472 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 100 Threads 2-37
+2025-11-10 22:26:20,489 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 200 Threads 3-37
+2025-11-10 22:26:20,489 INFO o.a.j.t.JMeterThread: Thread is done: READ Heavy – 200 Threads 3-37
+2025-11-10 22:26:20,489 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 200 Threads 3-37
+2025-11-10 22:26:21,647 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 50 Threads 1-38
+2025-11-10 22:26:21,672 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 100 Threads 2-38
+2025-11-10 22:26:21,688 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 200 Threads 3-38
+2025-11-10 22:26:22,626 INFO o.a.j.t.JMeterThread: Thread is done: READ Heavy – 100 Threads 2-38
+2025-11-10 22:26:22,626 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 100 Threads 2-38
+2025-11-10 22:26:22,850 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 50 Threads 1-39
+2025-11-10 22:26:22,854 INFO o.a.j.t.JMeterThread: Thread is done: READ Heavy – 200 Threads 3-38
+2025-11-10 22:26:22,855 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 200 Threads 3-38
+2025-11-10 22:26:22,869 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 100 Threads 2-39
+2025-11-10 22:26:22,870 INFO o.a.j.t.JMeterThread: Thread is done: READ Heavy – 100 Threads 2-39
+2025-11-10 22:26:22,870 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 100 Threads 2-39
+2025-11-10 22:26:22,885 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 200 Threads 3-39
+2025-11-10 22:26:22,886 INFO o.a.j.t.JMeterThread: Thread is done: READ Heavy – 200 Threads 3-39
+2025-11-10 22:26:22,886 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 200 Threads 3-39
+2025-11-10 22:26:24,052 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 50 Threads 1-40
+2025-11-10 22:26:24,070 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 100 Threads 2-40
+2025-11-10 22:26:24,085 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 200 Threads 3-40
+2025-11-10 22:26:24,422 INFO o.a.j.t.JMeterThread: Thread is done: READ Heavy – 200 Threads 3-40
+2025-11-10 22:26:24,422 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 200 Threads 3-40
+2025-11-10 22:26:24,644 INFO o.a.j.t.JMeterThread: Thread is done: READ Heavy – 100 Threads 2-40
+2025-11-10 22:26:24,644 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 100 Threads 2-40
+2025-11-10 22:26:25,251 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 50 Threads 1-41
+2025-11-10 22:26:25,270 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 100 Threads 2-41
+2025-11-10 22:26:25,270 INFO o.a.j.t.JMeterThread: Thread is done: READ Heavy – 100 Threads 2-41
+2025-11-10 22:26:25,270 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 100 Threads 2-41
+2025-11-10 22:26:25,288 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 200 Threads 3-41
+2025-11-10 22:26:25,292 INFO o.a.j.t.JMeterThread: Thread is done: READ Heavy – 200 Threads 3-41
+2025-11-10 22:26:25,301 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 200 Threads 3-41
+2025-11-10 22:26:26,451 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 50 Threads 1-42
+2025-11-10 22:26:26,472 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 100 Threads 2-42
+2025-11-10 22:26:26,487 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 200 Threads 3-42
+2025-11-10 22:26:26,823 INFO o.a.j.t.JMeterThread: Thread is done: READ Heavy – 200 Threads 3-42
+2025-11-10 22:26:26,823 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 200 Threads 3-42
+2025-11-10 22:26:26,971 INFO o.a.j.t.JMeterThread: Thread is done: READ Heavy – 100 Threads 2-42
+2025-11-10 22:26:26,971 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 100 Threads 2-42
+2025-11-10 22:26:27,651 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 50 Threads 1-43
+2025-11-10 22:26:27,673 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 100 Threads 2-43
+2025-11-10 22:26:27,689 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 200 Threads 3-43
+2025-11-10 22:26:28,091 INFO o.a.j.t.JMeterThread: Thread is done: READ Heavy – 200 Threads 3-43
+2025-11-10 22:26:28,091 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 200 Threads 3-43
+2025-11-10 22:26:28,113 INFO o.a.j.t.JMeterThread: Thread is done: READ Heavy – 100 Threads 2-43
+2025-11-10 22:26:28,113 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 100 Threads 2-43
+2025-11-10 22:26:28,848 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 50 Threads 1-44
+2025-11-10 22:26:28,874 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 100 Threads 2-44
+2025-11-10 22:26:28,887 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 200 Threads 3-44
+2025-11-10 22:26:29,263 INFO o.a.j.t.JMeterThread: Thread is done: READ Heavy – 100 Threads 2-44
+2025-11-10 22:26:29,263 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 100 Threads 2-44
+2025-11-10 22:26:29,564 INFO o.a.j.t.JMeterThread: Thread is done: READ Heavy – 200 Threads 3-44
+2025-11-10 22:26:29,564 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 200 Threads 3-44
+2025-11-10 22:26:30,052 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 50 Threads 1-45
+2025-11-10 22:26:30,073 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 100 Threads 2-45
+2025-11-10 22:26:30,073 INFO o.a.j.t.JMeterThread: Thread is done: READ Heavy – 100 Threads 2-45
+2025-11-10 22:26:30,073 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 100 Threads 2-45
+2025-11-10 22:26:30,088 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 200 Threads 3-45
+2025-11-10 22:26:30,088 INFO o.a.j.t.JMeterThread: Thread is done: READ Heavy – 200 Threads 3-45
+2025-11-10 22:26:30,088 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 200 Threads 3-45
+2025-11-10 22:26:31,247 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 50 Threads 1-46
+2025-11-10 22:26:31,270 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 100 Threads 2-46
+2025-11-10 22:26:31,289 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 200 Threads 3-46
+2025-11-10 22:26:32,239 INFO o.a.j.t.JMeterThread: Thread is done: READ Heavy – 200 Threads 3-46
+2025-11-10 22:26:32,239 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 200 Threads 3-46
+2025-11-10 22:26:32,373 INFO o.a.j.t.JMeterThread: Thread is done: READ Heavy – 100 Threads 2-46
+2025-11-10 22:26:32,373 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 100 Threads 2-46
+2025-11-10 22:26:32,449 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 50 Threads 1-47
+2025-11-10 22:26:32,471 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 100 Threads 2-47
+2025-11-10 22:26:32,472 INFO o.a.j.t.JMeterThread: Thread is done: READ Heavy – 100 Threads 2-47
+2025-11-10 22:26:32,472 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 100 Threads 2-47
+2025-11-10 22:26:32,489 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 200 Threads 3-47
+2025-11-10 22:26:32,490 INFO o.a.j.t.JMeterThread: Thread is done: READ Heavy – 200 Threads 3-47
+2025-11-10 22:26:32,490 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 200 Threads 3-47
+2025-11-10 22:26:33,652 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 50 Threads 1-48
+2025-11-10 22:26:33,675 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 100 Threads 2-48
+2025-11-10 22:26:33,690 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 200 Threads 3-48
+2025-11-10 22:26:34,347 INFO o.a.j.t.JMeterThread: Thread is done: READ Heavy – 100 Threads 2-48
+2025-11-10 22:26:34,347 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 100 Threads 2-48
+2025-11-10 22:26:34,769 INFO o.a.j.t.JMeterThread: Thread is done: READ Heavy – 200 Threads 3-48
+2025-11-10 22:26:34,769 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 200 Threads 3-48
+2025-11-10 22:26:34,847 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 50 Threads 1-49
+2025-11-10 22:26:34,873 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 100 Threads 2-49
+2025-11-10 22:26:34,873 INFO o.a.j.t.JMeterThread: Thread is done: READ Heavy – 100 Threads 2-49
+2025-11-10 22:26:34,873 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 100 Threads 2-49
+2025-11-10 22:26:34,888 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 200 Threads 3-49
+2025-11-10 22:26:34,888 INFO o.a.j.t.JMeterThread: Thread is done: READ Heavy – 200 Threads 3-49
+2025-11-10 22:26:34,888 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 200 Threads 3-49
+2025-11-10 22:26:36,048 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 50 Threads 1-50
+2025-11-10 22:26:36,072 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 100 Threads 2-50
+2025-11-10 22:26:36,085 INFO o.a.j.t.JMeterThread: Thread started: READ Heavy – 200 Threads 3-50
+2025-11-10 22:26:36,305 INFO o.a.j.t.JMeterThread: Thread is done: READ Heavy – 100 Threads 2-50
+2025-11-10 22:26:36,305 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 100 Threads 2-50
+2025-11-10 22:26:36,363 INFO o.a.j.t.JMeterThread: Thread is done: READ Heavy – 200 Threads 3-50
+2025-11-10 22:26:36,363 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 200 Threads 3-50
+2025-11-10 22:35:36,691 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 50 Threads 1-2
+2025-11-10 22:35:36,698 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 50 Threads 1-10
+2025-11-10 22:35:36,764 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 50 Threads 1-27
+2025-11-10 22:35:36,783 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 50 Threads 1-12
+2025-11-10 22:35:36,785 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 50 Threads 1-18
+2025-11-10 22:35:36,798 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 50 Threads 1-29
+2025-11-10 22:35:36,825 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 50 Threads 1-37
+2025-11-10 22:35:36,841 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 50 Threads 1-32
+2025-11-10 22:35:36,852 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 50 Threads 1-24
+2025-11-10 22:35:36,857 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 50 Threads 1-39
+2025-11-10 22:35:36,866 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 50 Threads 1-26
+2025-11-10 22:35:36,869 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 50 Threads 1-31
+2025-11-10 22:35:36,870 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 50 Threads 1-45
+2025-11-10 22:35:36,887 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 50 Threads 1-50
+2025-11-10 22:35:36,903 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 50 Threads 1-3
+2025-11-10 22:35:36,967 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 50 Threads 1-5
+2025-11-10 22:35:36,968 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 50 Threads 1-36
+2025-11-10 22:35:36,967 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 50 Threads 1-1
+2025-11-10 22:35:36,968 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 50 Threads 1-42
+2025-11-10 22:35:36,967 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 50 Threads 1-28
+2025-11-10 22:35:37,020 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 50 Threads 1-47
+2025-11-10 22:35:37,024 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 50 Threads 1-19
+2025-11-10 22:35:37,033 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 50 Threads 1-20
+2025-11-10 22:35:37,033 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 50 Threads 1-4
+2025-11-10 22:35:37,043 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 50 Threads 1-35
+2025-11-10 22:35:37,046 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 50 Threads 1-11
+2025-11-10 22:35:37,046 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 50 Threads 1-13
+2025-11-10 22:35:37,047 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 50 Threads 1-41
+2025-11-10 22:35:37,058 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 50 Threads 1-17
+2025-11-10 22:35:37,083 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 50 Threads 1-15
+2025-11-10 22:35:37,085 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 50 Threads 1-6
+2025-11-10 22:35:37,121 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 50 Threads 1-30
+2025-11-10 22:35:37,123 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 50 Threads 1-38
+2025-11-10 22:35:37,128 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 50 Threads 1-8
+2025-11-10 22:35:37,143 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 50 Threads 1-21
+2025-11-10 22:35:37,163 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 50 Threads 1-14
+2025-11-10 22:35:37,177 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 50 Threads 1-7
+2025-11-10 22:35:37,177 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 50 Threads 1-34
+2025-11-10 22:35:37,185 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 50 Threads 1-25
+2025-11-10 22:35:37,185 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 50 Threads 1-46
+2025-11-10 22:35:37,188 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 50 Threads 1-40
+2025-11-10 22:35:37,196 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 50 Threads 1-23
+2025-11-10 22:35:37,197 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 50 Threads 1-22
+2025-11-10 22:35:37,198 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 50 Threads 1-33
+2025-11-10 22:35:37,206 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 50 Threads 1-44
+2025-11-10 22:35:37,219 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 50 Threads 1-43
+2025-11-10 22:35:37,231 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 50 Threads 1-49
+2025-11-10 22:35:37,240 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 50 Threads 1-48
+2025-11-10 22:35:37,242 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 50 Threads 1-16
+2025-11-10 22:35:37,245 INFO o.a.j.t.JMeterThread: Thread finished: READ Heavy – 50 Threads 1-9
+2025-11-10 22:35:37,245 INFO o.a.j.e.StandardJMeterEngine: Notifying test listeners of end of test
+2025-11-10 22:35:37,245 INFO o.a.j.s.FileServer: Close: /Users/zineb/Desktop/rest-benchmark/docker/jmeter-data/categories.csv
+2025-11-10 22:35:37,245 INFO o.a.j.s.FileServer: Close: /Users/zineb/Desktop/rest-benchmark/docker/jmeter-data/items.csv
+2025-11-10 22:35:37,245 INFO o.a.j.v.b.BackendListener: Worker ended
+2025-11-10 22:35:37,247 INFO o.a.j.v.b.i.InfluxdbBackendListenerClient: Sending last metrics to InfluxDB
+2025-11-10 22:35:37,247 INFO o.a.j.v.b.i.HttpMetricsSender: Destroying 
+2025-11-10 22:35:37,252 INFO o.a.j.g.u.JMeterMenuBar: setRunning(false, *local*)

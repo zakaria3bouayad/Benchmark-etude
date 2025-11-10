@@ -1,0 +1,135 @@
+## ========================================
+## prometheus.yml
+## Configuration Prometheus pour scraper les métriques JVM
+## ========================================
+
+global:
+  # Intervalle de scraping par défaut
+  scrape_interval: 15s
+
+  # Délai avant évaluation des règles
+  evaluation_interval: 15s
+
+  # Timeout par défaut pour les scrapes
+  scrape_timeout: 10s
+
+  # Labels externes ajoutés à toutes les métriques
+  external_labels:
+    monitor: "rest-benchmark"
+    environment: "dev"
+
+# Configuration des alertes (optionnel)
+# alerting:
+#   alertmanagers:
+#     - static_configs:
+#         - targets: ['alertmanager:9093']
+
+# Fichiers de règles d'alerte (optionnel)
+# rule_files:
+#   - "alerts.yml"
+
+# ========================================
+# Configuration des scrapes
+# ========================================
+scrape_configs:
+
+  # ----------------------------------------
+  # Prometheus lui-même (self-monitoring)
+  # ----------------------------------------
+  - job_name: "prometheus"
+    static_configs:
+      - targets: ["localhost:9090"]
+    metrics_path: "/metrics"
+    scrape_interval: 15s
+
+  # ----------------------------------------
+  # Variante A - Jersey (JMX Exporter)
+  # ----------------------------------------
+  - job_name: "variant-a-jersey"
+    static_configs:
+      - targets: ["host.docker.internal:9091"]
+    metrics_path: "/metrics"
+    scrape_interval: 10s
+    scrape_timeout: 10s
+
+    # Labels personnalisés
+    relabel_configs:
+      - source_labels: [__address__]
+        target_label: variant
+        replacement: "A-Jersey"
+      - source_labels: [__address__]
+        target_label: framework
+        replacement: "JAX-RS"
+      - source_labels: [__address__]
+        target_label: instance
+        replacement: "variant-a"
+
+  # ----------------------------------------
+  # Variante C - Spring MVC (Actuator)
+  # ----------------------------------------
+  - job_name: "variant-c-springmvc"
+    static_configs:
+      - targets: ["host.docker.internal:8082"]
+    metrics_path: "/actuator/prometheus"
+    scrape_interval: 10s
+    scrape_timeout: 10s
+
+    # Labels personnalisés
+    relabel_configs:
+      - source_labels: [__address__]
+        target_label: variant
+        replacement: "C-SpringMVC"
+      - source_labels: [__address__]
+        target_label: framework
+        replacement: "Spring-MVC"
+      - source_labels: [__address__]
+        target_label: instance
+        replacement: "variant-c"
+
+  # ----------------------------------------
+  # Variante D - Spring Data REST (Actuator)
+  # ----------------------------------------
+  - job_name: "variant-d-springdata"
+    static_configs:
+      - targets: ["host.docker.internal:8083"]
+    metrics_path: "/actuator/prometheus"
+    scrape_interval: 10s
+    scrape_timeout: 10s
+
+    # Labels personnalisés
+    relabel_configs:
+      - source_labels: [__address__]
+        target_label: variant
+        replacement: "D-SpringDataREST"
+      - source_labels: [__address__]
+        target_label: framework
+        replacement: "Spring-Data-REST"
+      - source_labels: [__address__]
+        target_label: instance
+        replacement: "variant-d"
+
+  # ----------------------------------------
+  # PostgreSQL Exporter (optionnel)
+  # ----------------------------------------
+  # - job_name: "postgres"
+  #   static_configs:
+  #     - targets: ["postgres-exporter:9187"]
+  #   scrape_interval: 30s
+
+  # ----------------------------------------
+  # Node Exporter (optionnel - métriques système)
+  # ----------------------------------------
+  # - job_name: "node"
+  #   static_configs:
+  #     - targets: ["node-exporter:9100"]
+  #   scrape_interval: 30s
+
+# ========================================
+# Configuration du stockage (optionnel)
+# ========================================
+# storage:
+#   tsdb:
+#     path: /prometheus
+#     retention.time: 7d
+#     retention.size: 10GB
+
